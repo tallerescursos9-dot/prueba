@@ -1,0 +1,13 @@
+# ==========================================================
+# ✏️ CONFIGURACIÓN DE SU TAREA PROGRAMADA (solo edite este archivo)
+# Escriba el valor después del signo =, sin espacios ni tildes.
+# ==========================================================
+
+# Moneda que su Observatorio necesita comparar con el dólar.
+# Opciones: PEN (sol peruano), COP (peso colombiano), EUR (euro),
+#           MXN (peso mexicano), CLP (peso chileno), GBP (libra), CNY (yuan)
+MONEDA=PEN
+
+# Día en que se ejecuta sola (siempre a las 08h00 de Ecuador).
+# Opciones: lunes, martes, miercoles, jueves, viernes, sabado, domingo, todos
+DIA=lunes
